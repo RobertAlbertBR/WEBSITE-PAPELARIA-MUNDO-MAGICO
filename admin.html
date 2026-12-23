@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel Administrativo — Mundo Mágico</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-[#FAF7F2] text-[#3D1E10] min-h-screen antialiased">
+
+  <header class="bg-white border-b border-[#E6DDD2] sticky top-0 z-30">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <img src="assets/logo.jpg" alt="Logo Mundo Mágico" class="w-9 h-9 rounded-full object-cover border border-[#D1C3B4]" />
+        <div>
+          <span class="font-editorial text-base font-semibold block leading-none">Painel Administrativo</span>
+          <span class="text-[11px] font-medium text-[#6E4B3A]">Mundo Mágico · Gestão de Catálogo</span>
+        </div>
+      </div>
+      <div class="flex items-center gap-2.5">
+        <a href="index.html" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-[#FCEBF1] text-[#B81F57] hover:bg-[#F9D8E4] transition">
+          ← Ver loja
+        </a>
+        <button id="reset-demo-btn" type="button" class="text-xs font-semibold px-3.5 py-2 rounded-lg bg-white border border-[#E6DDD2] text-[#6E4B3A] hover:border-[#D1C3B4] transition cursor-pointer">
+          Restaurar padrão
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- PIN Gate -->
+  <section id="admin-login-gate" class="max-w-md mx-auto mt-16 p-6 bg-white rounded-xl border border-[#E6DDD2] shadow-sm">
+    <div class="text-center">
+      <h1 class="font-editorial text-2xl font-semibold text-[#3D1E10]">Acesso Administrativo</h1>
+      <p class="text-xs text-[#6E4B3A] mt-1">Protótipo local — PIN de teste: <strong class="tabular-nums text-[#D92B6B]">1234</strong></p>
+    </div>
+    <form id="pin-form" class="mt-5 space-y-3">
+      <input id="pin-input" type="password" inputmode="numeric" required placeholder="Digite o PIN (1234)" class="w-full px-4 py-2.5 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-center font-semibold tracking-widest tabular-nums" />
+      <p id="pin-error" class="hidden text-xs text-red-600 font-semibold text-center">PIN incorreto. Utilize 1234 para testar.</p>
+      <button type="submit" class="w-full bg-[#D92B6B] hover:bg-[#B81F57] text-white text-sm font-semibold py-2.5 rounded-lg transition cursor-pointer">
+        Entrar no painel
+      </button>
+    </form>
+  </section>
+
+  <!-- Main Admin Workspace -->
+  <main id="admin-workspace" class="hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-8">
+    <div id="admin-stats" class="grid grid-cols-2 lg:grid-cols-4 gap-4"></div>
+
+    <div class="flex flex-wrap gap-2 border-b border-[#E6DDD2] pb-3">
+      <button type="button" data-admin-tab="products" class="px-4 py-2 rounded-lg text-xs font-semibold bg-[#D92B6B] text-white cursor-pointer">Produtos e Preços</button>
+      <button type="button" data-admin-tab="orders" class="px-4 py-2 rounded-lg text-xs font-semibold bg-white text-[#6E4B3A] border border-[#E6DDD2] cursor-pointer">Pedidos e Orçamentos</button>
+      <button type="button" data-admin-tab="gallery" class="px-4 py-2 rounded-lg text-xs font-semibold bg-white text-[#6E4B3A] border border-[#E6DDD2] cursor-pointer">Portfólio</button>
+    </div>
+
+    <!-- Tab: Products -->
+    <section id="tab-products" class="space-y-6">
+      <div class="bg-white rounded-xl p-6 border border-[#E6DDD2]">
+        <h2 class="font-editorial text-lg font-semibold mb-4">Novo Produto</h2>
+        <form id="add-product-form" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+          <input name="name" type="text" required placeholder="Nome do produto" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm" />
+          <select name="category" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm font-medium">
+            <option value="escolar">Papelaria Escolar</option>
+            <option value="cadernos">Cadernos &amp; Planners</option>
+            <option value="copos">Copos &amp; Xícaras (Laser)</option>
+            <option value="lembrancinhas">Vidrinhos &amp; Lembrancinhas</option>
+            <option value="papelaria">Papelaria Personalizada</option>
+            <option value="impressao-3d">Impressão 3D</option>
+          </select>
+          <select name="orderType" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm font-medium">
+            <option value="online">Pedido Online</option>
+            <option value="quote">Sob Orçamento</option>
+          </select>
+          <input name="price" type="number" step="0.01" min="0" placeholder="Preço R$ (vazio = a definir)" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm tabular-nums" />
+          <input name="productionTime" type="text" placeholder="Prazo (ex: 3 a 5 dias úteis)" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm" />
+          <input name="imageUrl" type="url" placeholder="URL/caminho da foto (opcional)" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm" />
+          <input name="modelUrl" type="text" placeholder="Modelo 3D .glb/.stl (ex: assets/models/copo.glb)" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm" />
+          <input name="shortDesc" type="text" required placeholder="Descrição curta do produto" class="sm:col-span-2 lg:col-span-1 px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm" />
+          <button type="submit" class="bg-[#D92B6B] hover:bg-[#B81F57] text-white text-sm font-semibold py-2 px-4 rounded-lg transition cursor-pointer">
+            Cadastrar produto
+          </button>
+        </form>
+      </div>
+
+      <div id="admin-products-list" class="space-y-3"></div>
+    </section>
+
+    <!-- Tab: Orders -->
+    <section id="tab-orders" class="hidden space-y-4">
+      <div id="admin-orders-list" class="space-y-4"></div>
+    </section>
+
+    <!-- Tab: Gallery -->
+    <section id="tab-gallery" class="hidden space-y-6">
+      <div class="bg-white rounded-xl p-6 border border-[#E6DDD2]">
+        <h2 class="font-editorial text-lg font-semibold mb-4">Adicionar ao Portfólio</h2>
+        <form id="add-gallery-form" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+          <input name="title" type="text" required placeholder="Título do trabalho" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm" />
+          <select name="category" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm font-medium">
+            <option value="escolar">Papelaria Escolar</option>
+            <option value="cadernos">Cadernos &amp; Planners</option>
+            <option value="copos">Copos &amp; Xícaras (Laser)</option>
+            <option value="lembrancinhas">Vidrinhos &amp; Lembrancinhas</option>
+            <option value="papelaria">Papelaria Personalizada</option>
+            <option value="impressao-3d">Impressão 3D</option>
+          </select>
+          <input name="imageUrl" type="url" placeholder="Link da foto (opcional)" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm" />
+          <input name="caption" type="text" required placeholder="Legenda / detalhes" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm" />
+          <button type="submit" class="sm:col-span-2 lg:col-span-4 bg-[#D92B6B] hover:bg-[#B81F57] text-white text-sm font-semibold py-2 px-5 rounded-lg transition cursor-pointer">
+            Adicionar ao portfólio
+          </button>
+        </form>
+      </div>
+      <div id="admin-gallery-list" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+    </section>
+  </main>
+
+  <script src="js/store.js?v=8"></script>
+  <script src="js/admin.js?v=8"></script>
+</body>
+</html>

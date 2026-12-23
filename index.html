@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mundo Mágico — Papelaria, Laser e Impressão 3D | Betim e Região</title>
+  <meta name="description" content="Papelaria escolar e personalizada, copos e xícaras gravados a laser, vidrinhos de perfume e impressão 3D em Betim e região (MG)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-[#FAF7F2] text-[#3D1E10] antialiased">
+
+  <!-- Topbar discreta -->
+  <div class="bg-[#3D1E10] text-[#FAF7F2] text-xs py-2 px-4 text-center font-medium tracking-wide">
+    Atendimento e entregas em <strong>Betim e Região (MG)</strong> · Kits Escolares, Gravação a Laser e Impressão 3D
+  </div>
+
+  <!-- Header -->
+  <header class="sticky top-0 z-40 bg-[#FAF7F2]/95 backdrop-blur-sm border-b border-[#E6DDD2]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3">
+        <img src="assets/logo.jpg" alt="Logo Mundo Mágico" class="w-10 h-10 rounded-full object-cover border border-[#D1C3B4]" />
+        <div>
+          <span class="font-editorial text-lg font-semibold text-[#3D1E10] block leading-none">Mundo Mágico</span>
+          <span class="text-[11px] font-medium text-[#6E4B3A]">Personalizados · Laser · 3D</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-[#6E4B3A]" aria-label="Navegação principal">
+        <a href="#maquete" class="hover:text-[#3D1E10] transition">Ateliê 3D</a>
+        <a href="#catalogo" class="hover:text-[#3D1E10] transition">Catálogo</a>
+        <a href="#como-funciona" class="hover:text-[#3D1E10] transition">Como Funciona</a>
+        <a href="#galeria" class="hover:text-[#3D1E10] transition">Portfólio</a>
+        <a href="#sobre" class="hover:text-[#3D1E10] transition">Sobre</a>
+      </nav>
+
+      <div class="flex items-center gap-2.5">
+        <a href="admin.html" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-2 rounded-lg bg-white text-[#6E4B3A] border border-[#E6DDD2] hover:border-[#D1C3B4] hover:text-[#3D1E10] transition">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+          <span>Admin</span>
+        </a>
+        <button id="open-cart-btn" type="button" class="inline-flex items-center gap-2 bg-[#D92B6B] hover:bg-[#B81F57] text-white text-sm font-semibold px-4 py-2 rounded-lg transition cursor-pointer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="hidden sm:inline">Pedido</span>
+          <span id="cart-count-badge" class="tabular-nums inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 text-xs font-bold rounded-full bg-white text-[#D92B6B]">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <!-- Hero Editorial + Maquete 3D -->
+    <section id="maquete" class="pt-10 pb-14 lg:pt-14 lg:pb-20 border-b border-[#E6DDD2]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-10 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-5 space-y-6">
+          <p class="text-xs font-semibold uppercase tracking-widest text-[#D92B6B]">
+            Betim e Região · Produção Artesanal &amp; Digital
+          </p>
+
+          <h1 class="font-editorial text-3xl sm:text-4xl lg:text-[2.75rem] font-semibold text-[#3D1E10] leading-[1.14] tracking-tight">
+            Papelaria personalizada, gravação a laser e impressão 3D sob medida.
+          </h1>
+
+          <p class="text-base text-[#6E4B3A] leading-relaxed">
+            Dos kits escolares de volta às aulas aos copos gravados a laser, vidrinhos de perfume e peças 3D. Escolha itens rápidos para pedido online ou envie seu projeto exclusivo.
+          </p>
+
+          <div class="flex flex-wrap gap-3 pt-1">
+            <a href="#catalogo" class="inline-flex items-center gap-2 bg-[#D92B6B] hover:bg-[#B81F57] text-white text-sm font-semibold px-6 py-3 rounded-lg transition">
+              <span>Explorar catálogo</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </a>
+            <button type="button" id="hero-quote-btn" class="inline-flex items-center gap-2 bg-white hover:bg-[#F3EDE4] text-[#3D1E10] text-sm font-semibold px-5 py-3 rounded-lg border border-[#D1C3B4] transition cursor-pointer">
+              <span>Solicitar orçamento</span>
+            </button>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-5 border-t border-[#E6DDD2]">
+            <div>
+              <span class="text-sm font-bold text-[#3D1E10] block">Volta às Aulas</span>
+              <span class="text-xs text-[#6E4B3A]">Kits escolares personalizados</span>
+            </div>
+            <div>
+              <span class="text-sm font-bold text-[#3D1E10] block">Máquina a Laser</span>
+              <span class="text-xs text-[#6E4B3A]">Copos e xícaras gravados</span>
+            </div>
+            <div>
+              <span class="text-sm font-bold text-[#3D1E10] block">Impressão 3D</span>
+              <span class="text-xs text-[#6E4B3A]">Peças e projetos sob medida</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive 3D Maquete -->
+        <div class="lg:col-span-7">
+          <div id="atelier-stage">
+            <canvas id="atelier-canvas" aria-label="Maquete 3D interativa do Ateliê Mundo Mágico"></canvas>
+            <div id="hotspots-layer" class="absolute inset-0 pointer-events-none"></div>
+
+            <!-- Floating Hotspot Info Card -->
+            <div id="hotspot-info-card" class="hidden absolute bottom-4 left-4 right-4 sm:left-auto sm:right-4 sm:w-80 bg-white/95 backdrop-blur-sm border border-[#D1C3B4] rounded-xl p-4 shadow-lg z-30"></div>
+
+            <div class="absolute top-3.5 left-3.5 bg-white/90 border border-[#E6DDD2] rounded-lg px-3 py-1.5 text-[11px] font-medium text-[#6E4B3A] pointer-events-none">
+              Arraste para girar · Clique nos marcadores
+            </div>
+
+            <button id="toggle-3d-motion" type="button" class="absolute top-3.5 right-3.5 bg-white/90 hover:bg-white border border-[#E6DDD2] rounded-lg px-3 py-1.5 text-[11px] font-semibold text-[#3D1E10] z-30 cursor-pointer">
+              Pausar rotação
+            </button>
+          </div>
+
+          <!-- Camera Preset Controls -->
+          <div class="mt-3 flex flex-wrap items-center gap-1.5">
+            <button type="button" data-preset-cam="all" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#D92B6B] text-white border border-[#D92B6B] transition cursor-pointer">
+              Visão Geral
+            </button>
+            <button type="button" data-preset-cam="cadernos" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-[#6E4B3A] border border-[#E6DDD2] hover:border-[#D1C3B4] transition cursor-pointer">
+              Cadernos &amp; Escolar
+            </button>
+            <button type="button" data-preset-cam="copos" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-[#6E4B3A] border border-[#E6DDD2] hover:border-[#D1C3B4] transition cursor-pointer">
+              Copos &amp; Laser
+            </button>
+            <button type="button" data-preset-cam="papelaria" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-[#6E4B3A] border border-[#E6DDD2] hover:border-[#D1C3B4] transition cursor-pointer">
+              Papelaria
+            </button>
+            <button type="button" data-preset-cam="lembrancinhas" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-[#6E4B3A] border border-[#E6DDD2] hover:border-[#D1C3B4] transition cursor-pointer">
+              Vidrinhos &amp; Lembrancinhas
+            </button>
+            <button type="button" data-preset-cam="impressao-3d" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white text-[#6E4B3A] border border-[#E6DDD2] hover:border-[#D1C3B4] transition cursor-pointer">
+              Impressão 3D
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catálogo Híbrido -->
+    <section id="catalogo" class="py-16 lg:py-20 bg-white border-b border-[#E6DDD2]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-6 border-b border-[#E6DDD2]">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-[#D92B6B]">Catálogo</p>
+            <h2 class="font-editorial text-3xl font-semibold text-[#3D1E10] mt-1">Produtos e Projetos</h2>
+            <p class="text-sm text-[#6E4B3A] mt-1">Itens padrão seguem para pedido online. Lotes e projetos sob medida vão para orçamento direto.</p>
+          </div>
+
+          <div class="flex flex-col sm:flex-row gap-2.5 w-full md:w-auto">
+            <input id="catalog-search" type="search" placeholder="Buscar por nome ou categoria..." class="w-full sm:w-64 px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm text-[#3D1E10] placeholder-[#9A7B6B]" />
+            <select id="catalog-type-filter" class="px-3.5 py-2 rounded-lg bg-[#FAF7F2] border border-[#E6DDD2] text-sm font-medium text-[#3D1E10]">
+              <option value="all">Todos os formatos</option>
+              <option value="online">Pedido Online</option>
+              <option value="quote">Sob Orçamento</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Category Tabs -->
+        <div id="category-pills" class="flex flex-wrap gap-2 py-6"></div>
+
+        <!-- Products Grid -->
+        <div id="catalog-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+
+        <!-- Empty State -->
+        <div id="catalog-empty" class="hidden text-center py-12 bg-[#FAF7F2] rounded-xl border border-[#E6DDD2]">
+          <p class="font-editorial text-lg font-semibold text-[#3D1E10]">Nenhum item encontrado</p>
+          <p class="text-sm text-[#6E4B3A] mt-1">Limpe os filtros ou solicite um projeto personalizado pelo WhatsApp.</p>
+          <button id="clear-filters-btn" type="button" class="mt-4 px-4 py-2 rounded-lg bg-[#D92B6B] text-white text-sm font-semibold cursor-pointer">Limpar filtros</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Como Funciona -->
+    <section id="como-funciona" class="py-16 lg:py-20 bg-[#FAF7F2] border-b border-[#E6DDD2]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-xl mb-12">
+          <p class="text-xs font-semibold uppercase tracking-widest text-[#D92B6B]">Processo</p>
+          <h2 class="font-editorial text-3xl font-semibold text-[#3D1E10] mt-1">Como funciona seu pedido</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div class="border-t-2 border-[#D92B6B] pt-4">
+            <span class="tabular-nums text-xs font-bold text-[#D92B6B]">01</span>
+            <h3 class="font-editorial text-lg font-semibold text-[#3D1E10] mt-1">Escolha ou envie sua ideia</h3>
+            <p class="text-sm text-[#6E4B3A] mt-2 leading-relaxed">Selecione um item pronto no catálogo ou peça orçamento para lotes, gravação a laser e peças 3D.</p>
+          </div>
+          <div class="border-t-2 border-[#D1C3B4] pt-4">
+            <span class="tabular-nums text-xs font-bold text-[#6E4B3A]">02</span>
+            <h3 class="font-editorial text-lg font-semibold text-[#3D1E10] mt-1">Personalização e arte</h3>
+            <p class="text-sm text-[#6E4B3A] mt-2 leading-relaxed">Informe nome, tema e cores. Alinhamos os detalhes pelo WhatsApp antes de iniciar a produção.</p>
+          </div>
+          <div class="border-t-2 border-[#D1C3B4] pt-4">
+            <span class="tabular-nums text-xs font-bold text-[#6E4B3A]">03</span>
+            <h3 class="font-editorial text-lg font-semibold text-[#3D1E10] mt-1">Produção no ateliê</h3>
+            <p class="text-sm text-[#6E4B3A] mt-2 leading-relaxed">Encadernação, recorte eletrônico, máquina a laser e impressão 3D com conferência peça a peça.</p>
+          </div>
+          <div class="border-t-2 border-[#D1C3B4] pt-4">
+            <span class="tabular-nums text-xs font-bold text-[#6E4B3A]">04</span>
+            <h3 class="font-editorial text-lg font-semibold text-[#3D1E10] mt-1">Entrega em Betim e região</h3>
+            <p class="text-sm text-[#6E4B3A] mt-2 leading-relaxed">Retirada local em Betim ou entrega combinada na região metropolitana.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfólio & Avaliações -->
+    <section id="galeria" class="py-16 lg:py-20 bg-white border-b border-[#E6DDD2]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-[#D92B6B]">Portfólio</p>
+            <h2 class="font-editorial text-3xl font-semibold text-[#3D1E10] mt-1">Trabalhos realizados</h2>
+            <p class="text-sm text-[#6E4B3A] mt-1">Espaço preparado para receber as fotografias reais dos produtos.</p>
+          </div>
+          <a href="https://instagram.com/mund_magicop" target="_blank" rel="noopener noreferrer" class="text-sm font-semibold text-[#D92B6B] hover:underline">
+            Acompanhar no @mund_magicop →
+          </a>
+        </div>
+
+        <div id="gallery-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-14"></div>
+
+        <!-- Avaliações -->
+        <div class="pt-10 border-t border-[#E6DDD2]">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-6">
+            <div>
+              <h3 class="font-editorial text-2xl font-semibold text-[#3D1E10]">Avaliações de clientes</h3>
+              <p class="text-xs text-[#6E4B3A]">Modelos de exibição — serão substituídos pelos depoimentos reais.</p>
+            </div>
+            <span class="text-xs font-medium px-2.5 py-1 rounded bg-[#FAF7F2] border border-[#E6DDD2] text-[#6E4B3A]">
+              Exemplos de layout
+            </span>
+          </div>
+          <div id="reviews-grid" class="grid md:grid-cols-3 gap-5"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre Mim -->
+    <section id="sobre" class="py-16 lg:py-20 bg-[#FAF7F2]">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-12 gap-10 items-center">
+        <div class="md:col-span-4 flex justify-center">
+          <img src="assets/logo.jpg" alt="Marca Mundo Mágico" class="w-60 h-60 rounded-full object-cover border border-[#D1C3B4]" />
+        </div>
+        <div class="md:col-span-8 space-y-4">
+          <p class="text-xs font-semibold uppercase tracking-widest text-[#D92B6B]">O Ateliê</p>
+          <h2 class="font-editorial text-3xl font-semibold text-[#3D1E10]">Sobre a Mundo Mágico</h2>
+          <p class="text-[#6E4B3A] leading-relaxed">
+            Localizada em <strong>Betim (MG)</strong>, a Mundo Mágico reúne encadernação, papelaria escolar e festiva, gravação a laser em copos e xícaras, lembrancinhas em vidro e impressão 3D sob medida.
+          </p>
+          <p class="text-[#6E4B3A] leading-relaxed">
+            Cada encomenda é acompanhada de perto — do ajuste da arte até o acabamento final — para atender pedidos individuais, volta às aulas e eventos corporativos ou familiares.
+          </p>
+          <div class="flex flex-wrap gap-3 pt-2">
+            <a href="https://wa.me/5531984382810?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Mundo%20M%C3%A1gico." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-[#D92B6B] hover:bg-[#B81F57] text-white text-sm font-semibold px-5 py-2.5 rounded-lg transition">
+              WhatsApp (31) 98438-2810
+            </a>
+            <a href="https://instagram.com/mund_magicop" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-white hover:bg-[#F3EDE4] text-[#3D1E10] text-sm font-semibold px-5 py-2.5 rounded-lg border border-[#D1C3B4] transition">
+              Instagram @mund_magicop
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#3D1E10] text-[#FAF7F2] py-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+      <div class="flex items-center gap-3">
+        <img src="assets/logo.jpg" alt="Logo Mundo Mágico" class="w-10 h-10 rounded-full object-cover border border-[#9A7B6B]" />
+        <div>
+          <p class="font-editorial text-base font-semibold">Mundo Mágico</p>
+          <p class="text-xs text-[#D1C3B4]">Personalizados, Laser e Impressão 3D · Betim e Região (MG)</p>
+        </div>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-6 text-xs text-[#E6DDD2]">
+        <a href="https://instagram.com/mund_magicop" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">@mund_magicop</a>
+        <a href="https://wa.me/5531984382810" target="_blank" rel="noopener noreferrer" class="hover:text-white transition">(31) 98438-2810</a>
+        <a href="admin.html" class="hover:text-white underline">Painel Administrativo</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: Personalização / Orçamento -->
+  <div id="product-modal" class="hidden fixed inset-0 z-50 bg-[#3D1E10]/50 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="bg-white rounded-xl max-w-lg w-full max-h-[90vh] overflow-y-auto border border-[#D1C3B4] shadow-2xl p-6">
+      <div class="flex items-start justify-between gap-4 pb-4 border-b border-[#E6DDD2]">
+        <div>
+          <span id="modal-badge" class="inline-block text-[11px] font-semibold uppercase tracking-wider px-2 py-0.5 rounded"></span>
+          <h3 id="modal-title" class="font-editorial text-xl font-semibold text-[#3D1E10] mt-2"></h3>
+          <p id="modal-price" class="tabular-nums text-sm font-bold text-[#D92B6B] mt-0.5"></p>
+        </div>
+        <button id="close-product-modal" type="button" class="text-[#6E4B3A] hover:text-[#3D1E10] p-1 rounded cursor-pointer" aria-label="Fechar modal">✕</button>
+      </div>
+      <p id="modal-desc" class="text-sm text-[#6E4B3A] my-4"></p>
+      <form id="modal-form" class="space-y-4"></form>
+    </div>
+  </div>
+
+  <!-- Slide-over Cart Drawer -->
+  <div id="cart-drawer" class="hidden fixed inset-0 z-50 bg-[#3D1E10]/50 flex justify-end" role="dialog" aria-modal="true" aria-label="Meu Pedido">
+    <div class="bg-white w-full max-w-md h-full flex flex-col shadow-2xl border-l border-[#E6DDD2]">
+      <div class="p-5 border-b border-[#E6DDD2] flex items-center justify-between">
+        <div>
+          <h3 class="font-editorial text-lg font-semibold text-[#3D1E10]">Seu Pedido</h3>
+          <p class="text-xs text-[#6E4B3A]">Itens personalizados selecionados</p>
+        </div>
+        <button id="close-cart-btn" type="button" class="text-[#6E4B3A] hover:text-[#3D1E10] p-1.5 rounded cursor-pointer" aria-label="Fechar carrinho">✕</button>
+      </div>
+
+      <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-3"></div>
+
+      <div id="cart-footer" class="p-5 border-t border-[#E6DDD2] bg-[#FAF7F2] space-y-3">
+        <div class="flex items-center justify-between text-sm">
+          <span class="font-medium text-[#6E4B3A]">Subtotal estimado</span>
+          <span id="cart-subtotal" class="tabular-nums font-bold text-base text-[#3D1E10]">R$ 0,00</span>
+        </div>
+
+        <form id="checkout-form" class="space-y-2.5">
+          <input id="checkout-name" type="text" required placeholder="Seu nome completo" class="w-full px-3 py-2 rounded-lg bg-white border border-[#E6DDD2] text-sm" />
+          <input id="checkout-phone" type="tel" required placeholder="WhatsApp (ex: 31 99999-9999)" class="w-full px-3 py-2 rounded-lg bg-white border border-[#E6DDD2] text-sm" />
+          <select id="checkout-delivery" class="w-full px-3 py-2 rounded-lg bg-white border border-[#E6DDD2] text-sm font-medium">
+            <option value="Retirada em Betim">Retirada em Betim (MG)</option>
+            <option value="Entrega em Betim">Entrega local em Betim</option>
+            <option value="Entrega Região (Contagem/BH/Ibirité)">Entrega na Região (Contagem / BH / Ibirité)</option>
+          </select>
+          <input id="checkout-neighborhood" type="text" placeholder="Bairro / Cidade (para entrega)" class="w-full px-3 py-2 rounded-lg bg-white border border-[#E6DDD2] text-sm" />
+          <button type="submit" class="w-full bg-[#D92B6B] hover:bg-[#B81F57] text-white text-sm font-semibold py-2.5 rounded-lg transition cursor-pointer">
+            Finalizar e enviar no WhatsApp
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Visualizador 3D & Realidade Aumentada -->
+  <div id="viewer-3d-modal" class="hidden fixed inset-0 z-50 bg-[#3D1E10]/60 backdrop-blur-xs flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="viewer-3d-title">
+    <div class="bg-white rounded-xl max-w-lg w-full border border-[#D1C3B4] shadow-2xl overflow-hidden">
+      <div class="p-4 border-b border-[#E6DDD2] flex items-center justify-between gap-3">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-[#D92B6B]">Prévia Interativa</span>
+          <h3 id="viewer-3d-title" class="font-editorial text-lg font-semibold text-[#3D1E10]">Produto em 3D</h3>
+        </div>
+        <button id="close-viewer-3d" type="button" class="text-[#6E4B3A] hover:text-[#3D1E10] p-1.5 rounded cursor-pointer" aria-label="Fechar visualizador 3D">✕</button>
+      </div>
+
+      <div class="relative w-full h-80 bg-gradient-to-b from-[#F6EFE6] to-[#EFE5D8] overflow-hidden">
+        <video id="viewer-ar-video" autoplay playsinline muted class="hidden absolute inset-0 w-full h-full object-cover"></video>
+        <canvas id="viewer-3d-canvas" class="relative z-10 w-full h-full block cursor-grab"></canvas>
+      </div>
+
+      <p id="viewer-ar-status" class="hidden px-4 py-2 bg-[#FAF7F2] border-t border-[#E6DDD2] text-xs text-[#6E4B3A]"></p>
+
+      <div class="p-4 border-t border-[#E6DDD2] flex items-center justify-between gap-3 bg-white">
+        <span class="text-xs text-[#6E4B3A]">Arraste para girar 360°</span>
+        <div class="flex items-center gap-2">
+          <button id="btn-mode-3d" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#D92B6B] text-white cursor-pointer">
+            Modo 3D
+          </button>
+          <button id="btn-mode-ar" type="button" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-[#FAF7F2] text-[#3D1E10] border border-[#D1C3B4] hover:border-[#D92B6B] cursor-pointer">
+            Câmera (RA)
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="hidden fixed bottom-5 left-1/2 -translate-x-1/2 z-50 bg-[#3D1E10] text-white text-xs font-semibold px-4 py-2.5 rounded-lg shadow-lg"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/STLLoader.js"></script>
+  <script src="js/store.js?v=8"></script>
+  <script src="js/scene3d.js?v=8"></script>
+  <script src="js/product3d.js?v=8"></script>
+  <script src="js/app.js?v=8"></script>
+</body>
+</html>
